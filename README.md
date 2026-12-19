@@ -47,6 +47,11 @@ Everything lives in [`data/catalog.json`](data/catalog.json):
 
 Run `node scripts/test.js` before opening a pull request.
 
+### Keeping links fresh
+
+- `node scripts/check-links.js` checks that every OCW course page still exists.
+- `node scripts/enrich.js [course ids...]` re-reads OCW to set `video` and `videoPath`, and finds each course's YouTube lecture playlist. A playlist is only accepted if it contains the OCW course's own lecture videos, or if its title names the exact course number and term. Courses without a verified playlist fall back to a YouTube search link.
+
 ## Disclaimer
 
 Not affiliated with or endorsed by MIT. Course content belongs to MIT OpenCourseWare and its instructors and is licensed CC BY-NC-SA. Self-study doesn't earn MIT credit or a degree.

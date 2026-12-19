@@ -12,6 +12,8 @@ for (const [id, c] of Object.entries(courses)) {
   for (const p of c.prereqs) assert(courses[p], `${id}: unknown prereq ${p}`);
   assert(c.ocw || (c.ext && c.ext.length), `${id}: needs an OCW slug or an external link`);
   if (c.ocw) assert(/^[a-z0-9-]+$/.test(c.ocw), `${id}: bad OCW slug ${c.ocw}`);
+  if (c.yt) assert(/^PL[\w-]+$/.test(c.yt), `${id}: bad playlist id ${c.yt}`);
+  if (c.videoPath) assert(/^[a-z0-9_\/-]+\/$/.test(c.videoPath), `${id}: bad videoPath`);
 }
 const resolve = (g) => (typeof g === 'string' ? groups[g] : g);
 for (const d of degrees) {
