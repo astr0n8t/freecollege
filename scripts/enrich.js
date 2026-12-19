@@ -35,7 +35,7 @@ async function courseVideos(slug) {
   const pages = uniq([...sm.matchAll(/courses\/[^/]+\/([^<]*?)<\/loc>/g)].map((m) => m[1]));
 
   // 1) Video galleries (newer courses). Only lecture galleries count, not e.g. "instructor insights".
-  const galleries = pages.filter((p) => /^video_galleries\//.test(p) && !/insight/.test(p));
+  const galleries = pages.filter((p) => /^video_galleries\//.test(p) && !/insight|lab-/.test(p));
   galleries.sort((a, b) => /lecture/.test(b) - /lecture/.test(a));
   for (const g of galleries) {
     const ids = ytIds(await get(base + g));

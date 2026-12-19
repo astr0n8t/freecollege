@@ -12,6 +12,7 @@ It's a static site with no build step and no tracking. Your selections and progr
 | Path | Based on |
 | --- | --- |
 | 6-3 Computer Science and Engineering | MIT Course 6-3 |
+| 6-5 Electrical Engineering with Computing | MIT Course 6-5 (formerly 6-1) |
 | 18 Mathematics | MIT Course 18 (general) |
 | 8 Physics (Focused) | MIT Course 8 |
 | 14-1 Economics | MIT Course 14-1 |
